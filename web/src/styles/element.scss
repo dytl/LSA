@@ -1,0 +1,117 @@
+@forward 'element-plus/theme-chalk/src/common/var' with (
+  // 基础色调
+  $colors:
+    (
+      'primary': (
+        'base': #4f46e5
+      ),
+      'success': (
+        'base': #059669
+      ),
+      'warning': (
+        'base': #fbbf24
+      ),
+      'danger': (
+        'base': #f43f5e
+      ),
+      'error': (
+        'base': #f43f5e
+      ),
+      'info': (
+        'base': #909399
+      )
+    ),
+  $input: ('border-radius': 8px)
+);
+
+@use 'element-plus/theme-chalk/src/index' as *;
+
+.el-table {
+  border-radius: var(--el-table-border-radius);
+
+  .el-table__row {
+    height: 3.5rem;
+  }
+
+  .el-table__header {
+    height: 3.5rem;
+    background-color: #000;
+  }
+}
+
+.el-tabs {
+  border-radius: var(--el-table-border-radius);
+}
+
+.el-card {
+  border-radius: var(--el-card-border-radius) !important;
+}
+
+.el-pagination {
+  button {
+    border-radius: var(--el-page-border-radius) !important;
+  }
+  .el-pager {
+    .number {
+      border-radius: var(--el-page-border-radius) !important;
+    }
+    .more {
+      border-radius: var(--el-page-border-radius) !important;
+    }
+  }
+}
+.is-message-box {
+  z-index: 10000000 !important;
+}
+.el-message {
+  z-index: 10000001 !important;
+}
+
+// Header 组件全局样式
+.header-action {
+    display: grid;
+    width: 2.25rem;
+    height: 2.25rem;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    place-items: center;
+    transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    color: var(--el-text-color-regular);
+
+    &:hover {
+        background: color-mix(in srgb, var(--el-color-primary) 12%, transparent);
+        color: var(--el-color-primary);
+    }
+
+    &:focus-visible,
+    *:focus-visible {
+        outline: none;
+        box-shadow: none;
+    }
+
+    &:focus-visible {
+        background: color-mix(in srgb, var(--el-color-primary) 14%, transparent);
+        color: var(--el-color-primary);
+    }
+}
+
+.header-profile {
+    width: 2.5rem;
+}
+
+.header-breadcrumb {
+    .el-breadcrumb {
+        font-size: 13px;
+    }
+
+    .el-breadcrumb__inner {
+        color: var(--el-text-color-regular);
+        font-weight: 500;
+    }
+
+    .el-breadcrumb__separator {
+        color: var(--el-text-color-placeholder);
+    }
+}

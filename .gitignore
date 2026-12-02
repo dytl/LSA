@@ -1,0 +1,34 @@
+/public/hot
+/public/storage
+/public/admin
+/storage/*.key
+/nohup.out
+/vendor
+/fixer
+/catch
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+.phpunit.cache
+.php-cs-fixer.cache
+Homestead.json
+Homestead.yaml
+/.fleet
+/.idea
+/.vscode
+/.trae
+/packages
+auth.json
+
+# 前端
+/web/node_modules
+/web/.env
+/web/.env.local
+/web/.env.development.local
+/web/.env.production.local
+/web/dist
+
+# 本地内部文件
+/.web-git-backup
+/部署进度标记.md
